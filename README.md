@@ -101,10 +101,7 @@ pip install sentencepiece==0.1.99
 ```
 
 ## Contributions
-### Team Members
-- **Sidharth Choudhary**
-- **Ayan Panja** 
-- **Vijay Kumar Prajapat**
+- **Ayan Panja**
 
 
 
