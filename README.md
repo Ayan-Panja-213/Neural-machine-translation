@@ -89,7 +89,7 @@ README.md
 
 ### Visualization
 BLEU Score Comparison
-![BLEU Score Comparison](Training.png)
+![BLEU Score Comparison](ml_project_result.png)
 
 ### Model Architecture 
 English → Embedding(256) → LSTM Encoder → Attention → LSTM Decoder → Hindi Output
